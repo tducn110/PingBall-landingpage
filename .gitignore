@@ -6,3 +6,4 @@ drizzle/migrations
 .next
 .turbo
 .vercel
+.env.*
